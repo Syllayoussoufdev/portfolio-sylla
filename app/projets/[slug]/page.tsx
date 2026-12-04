@@ -22,6 +22,10 @@ import {
   AlertCircle,
   Cpu,
   TrendingUp,
+  Bot,
+  Workflow,
+  MessageCircle,
+  LayoutDashboard,
 } from "lucide-react";
 import { GithubIcon, FigmaIcon, CanvaIcon, DriveIcon, YoutubeIcon } from "@/components/icons";
 
@@ -290,6 +294,42 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
                   <span>Dossier Assets</span>
                 </a>
               )}
+
+              {links.whatsappBot && (
+                <a
+                  href={links.whatsappBot}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-emerald-50 hover:bg-emerald-100 text-emerald-800 text-xs font-semibold border border-emerald-200 shadow-xs transition-all"
+                >
+                  <MessageCircle className="w-3.5 h-3.5 text-emerald-600" />
+                  <span>ChatBot IA WhatsApp</span>
+                </a>
+              )}
+
+              {links.n8n && (
+                <a
+                  href={links.n8n}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-orange-50 hover:bg-orange-100 text-orange-800 text-xs font-semibold border border-orange-200 shadow-xs transition-all"
+                >
+                  <Workflow className="w-3.5 h-3.5 text-orange-600" />
+                  <span>Automatisation n8n</span>
+                </a>
+              )}
+
+              {links.aiAgent && (
+                <a
+                  href={links.aiAgent}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-purple-50 hover:bg-purple-100 text-purple-800 text-xs font-semibold border border-purple-200 shadow-xs transition-all"
+                >
+                  <Bot className="w-3.5 h-3.5 text-purple-600" />
+                  <span>Agent IA</span>
+                </a>
+              )}
             </div>
           </div>
         </header>
@@ -547,9 +587,69 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
                   >
                     <span className="flex items-center gap-2">
                       <Globe className="w-4 h-4 text-[#2563EB]" />
-                      <span>Démo en production</span>
+                      <span>Site web en production</span>
                     </span>
                     <ArrowRight className="w-3.5 h-3.5 text-slate-400 group-hover:text-[#2563EB] group-hover:translate-x-0.5 transition-all" />
+                  </a>
+                )}
+
+                {links.wpadmin && (
+                  <a
+                    href={links.wpadmin}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center justify-between p-3 rounded-xl bg-white hover:bg-slate-100 text-[#0F172A] text-xs font-semibold border border-slate-200/80 transition-colors group"
+                  >
+                    <span className="flex items-center gap-2">
+                      <LayoutDashboard className="w-4 h-4 text-slate-700" />
+                      <span>Back-office WordPress (WP Admin)</span>
+                    </span>
+                    <ExternalLink className="w-3.5 h-3.5 text-slate-400 group-hover:text-slate-700 transition-colors" />
+                  </a>
+                )}
+
+                {links.n8n && (
+                  <a
+                    href={links.n8n}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center justify-between p-3 rounded-xl bg-white hover:bg-orange-50 text-[#0F172A] text-xs font-semibold border border-slate-200/80 transition-colors group"
+                  >
+                    <span className="flex items-center gap-2">
+                      <Workflow className="w-4 h-4 text-[#F97316]" />
+                      <span>Automatisation n8n</span>
+                    </span>
+                    <ExternalLink className="w-3.5 h-3.5 text-slate-400 group-hover:text-[#F97316] transition-colors" />
+                  </a>
+                )}
+
+                {links.whatsappBot && (
+                  <a
+                    href={links.whatsappBot}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center justify-between p-3 rounded-xl bg-white hover:bg-emerald-50 text-[#0F172A] text-xs font-semibold border border-slate-200/80 transition-colors group"
+                  >
+                    <span className="flex items-center gap-2">
+                      <MessageCircle className="w-4 h-4 text-emerald-600" />
+                      <span>ChatBot IA WhatsApp dédié</span>
+                    </span>
+                    <ExternalLink className="w-3.5 h-3.5 text-slate-400 group-hover:text-emerald-600 transition-colors" />
+                  </a>
+                )}
+
+                {links.aiAgent && (
+                  <a
+                    href={links.aiAgent}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center justify-between p-3 rounded-xl bg-white hover:bg-purple-50 text-[#0F172A] text-xs font-semibold border border-slate-200/80 transition-colors group"
+                  >
+                    <span className="flex items-center gap-2">
+                      <Bot className="w-4 h-4 text-purple-600" />
+                      <span>Agent IA (Evolution IA)</span>
+                    </span>
+                    <ExternalLink className="w-3.5 h-3.5 text-slate-400 group-hover:text-purple-600 transition-colors" />
                   </a>
                 )}
 
@@ -562,9 +662,39 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
                   >
                     <span className="flex items-center gap-2">
                       <FigmaIcon className="w-4 h-4 text-purple-600" />
-                      <span>Fichier Figma</span>
+                      <span>Maquette Figma Prototypée</span>
                     </span>
                     <ExternalLink className="w-3.5 h-3.5 text-slate-400 group-hover:text-purple-600 transition-colors" />
+                  </a>
+                )}
+
+                {links.canvaStrategie && (
+                  <a
+                    href={links.canvaStrategie}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center justify-between p-3 rounded-xl bg-white hover:bg-cyan-50 text-[#0F172A] text-xs font-semibold border border-slate-200/80 transition-colors group"
+                  >
+                    <span className="flex items-center gap-2">
+                      <CanvaIcon className="w-4 h-4" />
+                      <span>Stratégie de Communication (Canva)</span>
+                    </span>
+                    <ExternalLink className="w-3.5 h-3.5 text-slate-400 group-hover:text-cyan-600 transition-colors" />
+                  </a>
+                )}
+
+                {links.canvaCharte && (
+                  <a
+                    href={links.canvaCharte}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center justify-between p-3 rounded-xl bg-white hover:bg-cyan-50 text-[#0F172A] text-xs font-semibold border border-slate-200/80 transition-colors group"
+                  >
+                    <span className="flex items-center gap-2">
+                      <CanvaIcon className="w-4 h-4" />
+                      <span>Charte Graphique (Canva)</span>
+                    </span>
+                    <ExternalLink className="w-3.5 h-3.5 text-slate-400 group-hover:text-cyan-600 transition-colors" />
                   </a>
                 )}
 
@@ -607,7 +737,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
                   >
                     <span className="flex items-center gap-2">
                       <DriveIcon className="w-4 h-4" />
-                      <span>Dossier Drive / Livrables</span>
+                      <span>Dossier Drive / Affiches &amp; Vidéos</span>
                     </span>
                     <ExternalLink className="w-3.5 h-3.5 text-slate-400 group-hover:text-amber-600 transition-colors" />
                   </a>
@@ -628,11 +758,22 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
                   </a>
                 )}
 
-                {!links.demo && !links.figma && !links.github && !links.canva && !links.drive && !links.video && (
-                  <p className="text-xs text-[#64748B] italic py-2">
-                    Aucun lien externe public n&apos;est associé à ce projet.
-                  </p>
-                )}
+                {!links.demo &&
+                  !links.wpadmin &&
+                  !links.n8n &&
+                  !links.whatsappBot &&
+                  !links.aiAgent &&
+                  !links.figma &&
+                  !links.canvaStrategie &&
+                  !links.canvaCharte &&
+                  !links.github &&
+                  !links.canva &&
+                  !links.drive &&
+                  !links.video && (
+                    <p className="text-xs text-[#64748B] italic py-2">
+                      Aucun lien externe public n&apos;est associé à ce projet.
+                    </p>
+                  )}
               </div>
             </div>
 

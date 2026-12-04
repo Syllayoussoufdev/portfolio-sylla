@@ -48,7 +48,14 @@
 
 ## Réalisations & Études de Cas Réelles
 
-### 1. Mashar Immobilier (Abidjan, Côte d'Ivoire)
+### 1. NAFFALAH Technologies (Écosystème Digital 360° — Web, Branding, Vidéo & IA)
+- **URL Étude de cas Web & IA** : https://syllayoussouf.com/projets/naffalah-technologies-plateforme-web-ia
+- **URL Étude de cas Branding & UI/UX** : https://syllayoussouf.com/projets/naffalah-technologies-branding-strategie-ui-ux
+- **URL Étude de cas Campagne Vidéo IA** : https://syllayoussouf.com/projets/naffalah-technologies-campagne-video-ia
+- **Secteur** : Technologies, Services Digitaux & Intelligence Artificielle.
+- **Livrables clés** : Stratégie de communication & Charte graphique (Canva), Maquette Figma prototypée, Site web hybride WordPress Headless × Next.js (https://naffala-technologie.vercel.app/), Automatisations n8n, ChatBot IA WhatsApp dédié (+225 01 53 66 33 58), Agent IA (Evolution IA), et 2 affiches promotionnelles & vidéos IA.
+
+### 2. Mashar Immobilier (Abidjan, Côte d'Ivoire)
 - **URL** : https://syllayoussouf.com/projets/site-mashar-immobilier
 - **Secteur** : Promotion immobilière & gestion locative de prestige.
 - **Problème client** : Absence de vitrine digitale moderne pour valoriser des biens haut de gamme à Abidjan, friction dans la capture des prospects et dépendance exclusive aux appels téléphoniques non qualifiés.
